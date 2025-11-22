@@ -1,0 +1,13 @@
+{
+  "users": [
+    {"id": 1, "name": "Ana", "watchedMovieIds": [101, 102]},
+    {"id": 2, "name": "Luis", "watchedMovieIds": [102, 103]},
+    {"id": 3, "name": "Juan", "watchedMovieIds": [101, 104]}
+  ],
+  "movies": [
+    {"id": 101, "title": "Película A", "genre": "Acción", "rating": 4.5, "year": 2020},
+    {"id": 102, "title": "Película B", "genre": "Comedia", "rating": 3.8, "year": 2019},
+    {"id": 103, "title": "Película C", "genre": "Drama", "rating": 4.2, "year": 2021},
+    {"id": 104, "title": "Película D", "genre": "Ciencia Ficción", "rating": 4.9, "year": 2022}
+  ]
+}
